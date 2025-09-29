@@ -1,0 +1,19 @@
+{
+  "name": "harry-potter",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+      "dev": "nodemon server.js"
+  },
+  "keywords": ["SENAI", "API", "bruxos"],
+  "author": "Luana",
+  "license": "MIT",
+  "description": "Criar uma API REST usando Node.js que permita gerenciar o cadastro de bruxos em Hogwarts",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
